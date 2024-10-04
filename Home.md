@@ -1,6 +1,6 @@
 Welcome to the bayanbulak.github.io wiki!
 
-## Purpose、
+## Purpose
 hello
 ## How
 Just write something
